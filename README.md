@@ -2,7 +2,7 @@
 
 A service that imports a product catalog from **SalesDrive CRM** and publishes products as **OLX** listings. It can also edit prices and descriptions in bulk before publishing.
 
-Frontend: [salesdrive-olx-front](https://github.com/DanyloUserGit/salesdrive-olx-front)
+Frontend: [salesdrive-olx-front](https://github.com/danylo-manuliak/salesdrive-olx-front)
 
 ## Features
 
