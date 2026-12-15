@@ -36,7 +36,7 @@ NestJS · TypeScript · MongoDB (Mongoose) · axios · fast-xml-parser · OLX Pa
 
 ```bash
 npm install
-# create a .env file with the variables below
+cp .env.example .env   # fill in the values
 npm run start:dev
 ```
 
